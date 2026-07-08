@@ -1,0 +1,21 @@
+{
+  "mag": "bin_03",
+  "records": [
+    {
+      "record_id": "bin_03_contig_2",
+      "regions": [
+        {
+          "region": 1,
+          "products": ["RiPP-like", "lanthipeptide"],
+          "start": 8100,
+          "end": 41200,
+          "contig_edge": false,
+          "knownclusterblast": {
+            "total_hits": 0,
+            "ranking": []
+          }
+        }
+      ]
+    }
+  ]
+}

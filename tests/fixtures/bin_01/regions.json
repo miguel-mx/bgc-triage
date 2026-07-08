@@ -1,0 +1,23 @@
+{
+  "mag": "bin_01",
+  "records": [
+    {
+      "record_id": "bin_01_contig_5",
+      "regions": [
+        {
+          "region": 1,
+          "products": ["NRPS"],
+          "start": 10234,
+          "end": 48567,
+          "contig_edge": false,
+          "knownclusterblast": {
+            "total_hits": 2,
+            "ranking": [
+              {"mibig_id": "BGC0000123", "description": "coelibactin biosynthetic gene cluster", "similarity": 22}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

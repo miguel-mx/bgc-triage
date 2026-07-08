@@ -1,0 +1,36 @@
+{
+  "mag": "bin_02",
+  "records": [
+    {
+      "record_id": "bin_02_contig_1",
+      "regions": [
+        {
+          "region": 1,
+          "products": ["T1PKS"],
+          "start": 2,
+          "end": 19540,
+          "contig_edge": true,
+          "knownclusterblast": {
+            "total_hits": 1,
+            "ranking": [
+              {"mibig_id": "BGC0000456", "description": "partial polyketide cluster", "similarity": 12}
+            ]
+          }
+        },
+        {
+          "region": 2,
+          "products": ["terpene"],
+          "start": 51000,
+          "end": 72300,
+          "contig_edge": false,
+          "knownclusterblast": {
+            "total_hits": 4,
+            "ranking": [
+              {"mibig_id": "BGC0000789", "description": "hopene biosynthetic gene cluster", "similarity": 95}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "mag": "bin_06",
+  "records": [
+    {
+      "record_id": "bin_06_chromosome",
+      "regions": [
+        {
+          "region": 1,
+          "products": ["T2PKS"],
+          "start": 100000,
+          "end": 135000,
+          "contig_edge": false,
+          "knownclusterblast": {
+            "total_hits": 6,
+            "ranking": [
+              {"mibig_id": "BGC0000194", "description": "actinorhodin biosynthetic gene cluster", "similarity": 100}
+            ]
+          }
+        },
+        {
+          "region": 2,
+          "products": ["NRPS", "PKS"],
+          "start": 300000,
+          "end": 356000,
+          "contig_edge": false,
+          "knownclusterblast": {
+            "total_hits": 5,
+            "ranking": [
+              {"mibig_id": "BGC0000324", "description": "CDA biosynthetic gene cluster", "similarity": 88}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
